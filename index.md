@@ -14,4 +14,4 @@ Ontdek de mogelijkheden:
     - Slim wonen, zonder gedoe: Breng domotica in uw bestaande woning met een draadloos systeem (Z-wave & Matter). 
         Start klein en breid later uit met toepassingen voor inbraakbeveiliging, rookdetectie en meer.
 
-Klaar om uw leven slimmer te maken? Neem contact op!
+Klaar om uw leven slimmer te maken?  Neem contact op!
